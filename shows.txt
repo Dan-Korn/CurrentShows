@@ -5,7 +5,6 @@ Abbott Elementary
 The Graham Norton Show
 The Gilded Age
 Dexter: Resurrection
-The Lord of the Rings: The Rings of Power
 Yellowjackets
 Percy Jackson and the Olympians
 
@@ -390,3 +389,4 @@ VisionQuest
 MobLand
 Cunk on Cinema
 The Lowdown
+The Lord of the Rings: The Rings of Power
